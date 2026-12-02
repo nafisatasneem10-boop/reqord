@@ -1,0 +1,24 @@
+{
+  "name": "reqord-marketplace",
+  "owner": {
+    "name": "YOUR-GITHUB-USERNAME"
+  },
+  "metadata": {
+    "description": "Reqord - Hiring Alignment, Context and Proof-of-Work Plugin for Recruiters, TA Specialists, and Hiring Managers"
+  },
+  "plugins": [
+    {
+      "name": "reqord",
+      "source": "./",
+      "strict": false,
+      "description": "Catch hiring scope drift, prep evidence-backed arguments privately, and build an anonymized proof-of-work and case-study portfolio.",
+      "version": "1.0.0",
+      "skills": [
+        "./skills/req-brief",
+        "./skills/req-argue",
+        "./skills/career-vault",
+        "./skills/portfolio-prep"
+      ]
+    }
+  ]
+}
